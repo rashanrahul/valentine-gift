@@ -7,7 +7,7 @@ export default function FinalMessage() {
   const [revealed, setRevealed] = useState(false)
 
   return (
-    <section className="experience-section relative min-h-screen flex flex-col items-center justify-center px-6 py-24 text-center overflow-hidden">
+    <section className="experience-section relative min-h-screen flex flex-col items-center justify-center px-6 py-24 text-center overflow-hidden translate-y-6 md:translate-y-10">
 
       {/* Background decorations */}
       {Array.from({ length: 15 }).map((_, i) => (
@@ -104,13 +104,16 @@ export default function FinalMessage() {
 
             <p className="text-pink-300 italic text-xl mt-8">
               Forever & Always...
-            </p>
+            </p> <br></br>
           </motion.div>
         )}
-      </AnimatePresence>
+      </AnimatePresence> <br></br>
 
       <p className="text-pink-300/50 text-xs tracking-widest mt-16">
         MADE WITH LOVE ❤️
+      </p> <br></br>
+      <p className="text-pink-300/70 text-xs tracking-wider mt-3">
+        Aradhana Invitations : +94 70 793 7390
       </p>
     </section>
   )

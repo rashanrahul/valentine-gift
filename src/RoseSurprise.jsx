@@ -28,7 +28,7 @@ export default function RoseSurprise() {
 
       <p className="text-pink-200 mt-8">
         Tap the rose to reveal your gift
-      </p>
+      </p> <br></br>
 
       <AnimatePresence>
         {revealed && (

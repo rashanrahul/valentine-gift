@@ -15,7 +15,7 @@ export default function MysteryGift() {
 
       <h2 className="text-4xl md:text-6xl text-pink-100 italic mb-12">
         Something Special For You
-      </h2>
+      </h2> <br></br> <br></br>
 
       <motion.button
         onClick={() => setOpened(!opened)}

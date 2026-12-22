@@ -11,7 +11,7 @@ export default function LoveLetter() {
 
       <h2 className="text-4xl md:text-5xl text-pink-100 italic mb-12">
         A Letter For You
-      </h2>
+      </h2> <br></br>
 
       {!isOpen && (
         <motion.div
@@ -78,14 +78,12 @@ export default function LoveLetter() {
               <p className="mt-4">
                 Every moment with you is a beautiful memory.
                 Your smile makes my world brighter, and your
-                presence makes every day special.
-              </p>
-
-              <p className="mt-4">
-                I may not have the perfect words to explain
+                presence makes every day special. I may not have the perfect words to explain
                 my feelings, but I want you to know how
                 special you are to me.
               </p>
+
+              
 
               <p className="mt-5">
                 Forever yours,
